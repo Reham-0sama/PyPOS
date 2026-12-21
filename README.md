@@ -2,7 +2,7 @@
 
 A desktop point-of-sale and shop-management program for a small electronics store, written in Python with Tkinter. It runs fully offline, stores its data in plain CSV files, and needs no third-party packages.
 
-This was built as a team project for **CET111 – Introduction to Computer and Programming, Phase 2**. It is a seven-member student project: the modules are split between the team, and each source file names the member who owns it.
+This was built as a team project for **CET111 – Introduction to Computer and Programming, Phase 2**. It is a seven-member student project: the modules are split across the team.
 
 ## What it does
 

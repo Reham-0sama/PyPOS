@@ -66,6 +66,6 @@ Data lives in `data/` as one CSV file per table.
 
 ## About this repository
 
-PyPOS is a team project: seven students built it together for CET111, splitting the program into the modules above, one or two files each. This repository is one member's copy of the finished code.
+PyPOS was built by a team for CET111.
 
-My own part was the shared interface layer in `ui.py` and the input checks in `validation.py`.
+
